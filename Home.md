@@ -8,4 +8,9 @@ The target of raptor is to create a distributed virtual actor framework for Rust
 * Actors are depolyed dynamically in the cluster
 * Actor supervision
 
+## Basic modules
+
+* Reliable distributed message bus, inspired by Vertx
+* Vitual actor
+
 [[Roadmap]]
