@@ -9,4 +9,4 @@ In the low level it still uses the distributed messaging system to send the cont
 
 # Distributed event bus
 
-A Message can be sent to an address and a handler can also register to handle the message sent to the address. The address and handler information can 
+A Message can be sent to an address and a handler can also register to handle the message sent to the address. The address and handler information can be registered in a distibuted memory database
